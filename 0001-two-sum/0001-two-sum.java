@@ -1,0 +1,41 @@
+class Solution {
+    public int[] twoSum(int[] nums, int target) {
+        int first=0;
+        while(first<=nums.length-2){
+            for(int i=first+1;i<nums.length;i++){
+                if(nums[i]+nums[first]==target){
+                    return new int[]{first,i};
+                }
+            }
+            first++;
+        }
+        return new int[]{-1,-1};
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// ArrayList<Integer>list=new ArrayList<>();
+//         for(int i=0;i<nums.length;i++){
+//             for(int j=i+1;j<nums.length;j++){
+//                 if (nums[i]+nums[j]==target){
+//                     return new int[]{i, j};
+//                 }
+//             }
+//         }
+//         return new int[]{};
