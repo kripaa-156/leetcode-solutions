@@ -7,6 +7,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0001-two-sum) |
+| [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,4 +44,20 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kripaa-156/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## String
+|  |
+| ------- |
+| [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
