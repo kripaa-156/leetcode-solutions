@@ -8,6 +8,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | ------- |
 | [0001-two-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0001-two-sum) |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+| [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,6 +53,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+| [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -60,4 +62,16 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
