@@ -49,6 +49,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Backtracking
 |  |
 | ------- |
@@ -74,4 +75,12 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
