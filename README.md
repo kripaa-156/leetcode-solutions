@@ -48,6 +48,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Backtracking
@@ -78,9 +79,14 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
