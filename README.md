@@ -7,6 +7,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0015-3sum) |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
 | [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -97,5 +98,10 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0015-3sum) |
 | [3983-subsequence-after-one-replacement](https://github.com/kripaa-156/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
