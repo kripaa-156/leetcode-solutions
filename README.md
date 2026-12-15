@@ -10,6 +10,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0015-3sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0015-3sum) |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
 | [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
+| [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -69,6 +70,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+| [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -89,6 +91,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 ## Simulation
 |  |
 | ------- |
+| [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
