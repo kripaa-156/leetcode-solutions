@@ -14,6 +14,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0442-find-all-duplicates-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
+| [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
@@ -23,6 +24,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
@@ -120,11 +122,13 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0015-3sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0015-3sum) |
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
 ## Pigeonhole Principle
 |  |
 | ------- |
