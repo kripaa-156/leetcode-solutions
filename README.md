@@ -37,6 +37,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0202-happy-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/kripaa-156/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kripaa-156/leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Binary Search
 |  |
 | ------- |
@@ -157,6 +158,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0141-linked-list-cycle](https://github.com/kripaa-156/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kripaa-156/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kripaa-156/leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
 | ------- |
