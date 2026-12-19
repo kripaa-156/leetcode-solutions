@@ -24,6 +24,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0001-two-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/kripaa-156/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/kripaa-156/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/kripaa-156/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -118,6 +119,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | ------- |
 | [0015-3sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0015-3sum) |
 | [0141-linked-list-cycle](https://github.com/kripaa-156/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/kripaa-156/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [3983-subsequence-after-one-replacement](https://github.com/kripaa-156/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
@@ -141,6 +143,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/kripaa-156/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/kripaa-156/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 ## Linked List
 |  |
@@ -148,6 +151,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0021-merge-two-sorted-lists](https://github.com/kripaa-156/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/kripaa-156/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/kripaa-156/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 ## Recursion
 |  |
 | ------- |
