@@ -106,6 +106,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -124,6 +125,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0141-linked-list-cycle](https://github.com/kripaa-156/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kripaa-156/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [3983-subsequence-after-one-replacement](https://github.com/kripaa-156/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
@@ -159,6 +161,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0141-linked-list-cycle](https://github.com/kripaa-156/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kripaa-156/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kripaa-156/leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
@@ -166,4 +169,5 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/kripaa-156/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
