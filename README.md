@@ -74,6 +74,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | ------- |
 | [0020-valid-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/kripaa-156/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/kripaa-156/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3983-subsequence-after-one-replacement](https://github.com/kripaa-156/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -110,6 +111,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0143-reorder-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0143-reorder-list) |
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/kripaa-156/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -121,6 +123,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/kripaa-156/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Two Pointers
 |  |
 | ------- |
@@ -190,4 +193,8 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+## Greedy
+|  |
+| ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/kripaa-156/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
