@@ -112,6 +112,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | ------- |
 | [0020-valid-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/kripaa-156/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/kripaa-156/leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -194,6 +195,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/kripaa-156/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
