@@ -18,6 +18,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0496-next-greater-element-i](https://github.com/kripaa-156/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/kripaa-156/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -121,6 +122,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kripaa-156/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kripaa-156/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/kripaa-156/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kripaa-156/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
@@ -202,6 +204,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | ------- |
 | [0155-min-stack](https://github.com/kripaa-156/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/kripaa-156/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Queue
 |  |
 | ------- |
