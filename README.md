@@ -77,6 +77,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | ------- |
 | [0020-valid-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+| [0394-decode-string](https://github.com/kripaa-156/leetcode-solutions/tree/master/0394-decode-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kripaa-156/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kripaa-156/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -118,6 +119,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0155-min-stack](https://github.com/kripaa-156/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/kripaa-156/leetcode-solutions/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/kripaa-156/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kripaa-156/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
@@ -199,6 +201,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0203-remove-linked-list-elements](https://github.com/kripaa-156/leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/kripaa-156/leetcode-solutions/tree/master/0394-decode-string) |
 ## Design
 |  |
 | ------- |
