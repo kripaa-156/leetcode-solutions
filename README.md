@@ -14,6 +14,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0287-find-the-duplicate-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0456-132-pattern](https://github.com/kripaa-156/leetcode-solutions/tree/master/0456-132-pattern) |
 | [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/kripaa-156/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
@@ -47,6 +48,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | ------- |
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0456-132-pattern](https://github.com/kripaa-156/leetcode-solutions/tree/master/0456-132-pattern) |
 | [1201-ugly-number-iii](https://github.com/kripaa-156/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -120,6 +122,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/kripaa-156/leetcode-solutions/tree/master/0394-decode-string) |
+| [0456-132-pattern](https://github.com/kripaa-156/leetcode-solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/kripaa-156/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kripaa-156/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/kripaa-156/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
@@ -220,5 +223,10 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 ## Monotonic Stack
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/kripaa-156/leetcode-solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/kripaa-156/leetcode-solutions/tree/master/0496-next-greater-element-i) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/kripaa-156/leetcode-solutions/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
