@@ -23,6 +23,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [1381-design-a-stack-with-increment-operation](https://github.com/kripaa-156/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/kripaa-156/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,6 +39,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0496-next-greater-element-i](https://github.com/kripaa-156/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/kripaa-156/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -138,6 +140,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/kripaa-156/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -165,6 +168,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [3842-toggle-light-bulbs](https://github.com/kripaa-156/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
