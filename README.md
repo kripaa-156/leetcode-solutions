@@ -21,6 +21,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/kripaa-156/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/kripaa-156/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 | [1672-richest-customer-wealth](https://github.com/kripaa-156/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/1929-concatenation-of-array) |
