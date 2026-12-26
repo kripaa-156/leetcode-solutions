@@ -21,6 +21,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0645-set-mismatch](https://github.com/kripaa-156/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/kripaa-156/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
+| [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -198,6 +199,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0237-delete-node-in-a-linked-list](https://github.com/kripaa-156/leetcode-solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0622-design-circular-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/0622-design-circular-queue) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kripaa-156/leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 ## Recursion
 |  |
 | ------- |
@@ -214,11 +216,13 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/0622-design-circular-queue) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/kripaa-156/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
+| [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 ## Queue
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/kripaa-156/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/0622-design-circular-queue) |
+| [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 ## Greedy
 |  |
 | ------- |
@@ -233,4 +237,12 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/kripaa-156/leetcode-solutions/tree/master/0456-132-pattern) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
+## Data Stream
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
