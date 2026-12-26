@@ -22,6 +22,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/kripaa-156/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
+| [1929-concatenation-of-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/kripaa-156/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -138,6 +139,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/kripaa-156/leetcode-solutions/tree/master/1260-shift-2d-grid) |
+| [1929-concatenation-of-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kripaa-156/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/kripaa-156/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
