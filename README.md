@@ -9,6 +9,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0001-two-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0015-3sum) |
 | [0041-first-missing-positive](https://github.com/kripaa-156/leetcode-solutions/tree/master/0041-first-missing-positive) |
+| [0053-maximum-subarray](https://github.com/kripaa-156/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kripaa-156/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
@@ -113,6 +114,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/kripaa-156/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kripaa-156/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
 ## Knapsack Problem
@@ -256,4 +258,8 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 |  |
 | ------- |
 | [1670-design-front-middle-back-queue](https://github.com/kripaa-156/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/kripaa-156/leetcode-solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
