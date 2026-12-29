@@ -10,6 +10,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 | [0015-3sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0015-3sum) |
 | [0041-first-missing-positive](https://github.com/kripaa-156/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0079-word-search](https://github.com/kripaa-156/leetcode-solutions/tree/master/0079-word-search) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/kripaa-156/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0268-missing-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kripaa-156/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/kripaa-156/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -112,6 +113,7 @@ My LeetCode solutions in Java, covering Data Structures and Algorithms. Tracking
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/kripaa-156/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0494-target-sum](https://github.com/kripaa-156/leetcode-solutions/tree/master/0494-target-sum) |
 ## Knapsack Problem
 |  |
